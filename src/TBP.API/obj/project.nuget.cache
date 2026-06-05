@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "co29qtbztrE=",
+  "success": true,
+  "projectFilePath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\TBP.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sh\\.nuget\\packages\\mediatr\\9.0.0\\mediatr.9.0.0.nupkg.sha512",
+    "C:\\Users\\sh\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
+    "C:\\Users\\sh\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

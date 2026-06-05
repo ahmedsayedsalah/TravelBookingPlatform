@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "A+cJf2AcaR0=",
+  "success": true,
+  "projectFilePath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sh\\.nuget\\packages\\mediatr\\9.0.0\\mediatr.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
