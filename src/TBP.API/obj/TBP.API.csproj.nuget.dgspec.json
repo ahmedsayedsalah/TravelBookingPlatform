@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\TBP.API.csproj": {}
+    "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\TBP.API.csproj": {}
   },
   "projects": {
-    "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\TBP.API.csproj": {
+    "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\TBP.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\TBP.API.csproj",
+        "projectUniqueName": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\TBP.API.csproj",
         "projectName": "TBP.API",
-        "projectPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\TBP.API.csproj",
+        "projectPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\TBP.API.csproj",
         "packagesPath": "C:\\Users\\sh\\.nuget\\packages\\",
-        "outputPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\obj\\",
+        "outputPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -31,16 +31,17 @@
         },
         "frameworks": {
           "net9.0": {
+            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {
-              "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj": {
-                "projectPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj"
+              "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj": {
+                "projectPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj"
               },
-              "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Contracts\\TBP.Contracts.csproj": {
-                "projectPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Contracts\\TBP.Contracts.csproj"
+              "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Contracts\\TBP.Contracts.csproj": {
+                "projectPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Contracts\\TBP.Contracts.csproj"
               },
-              "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\TBP.Infrastructure.csproj": {
-                "projectPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\TBP.Infrastructure.csproj"
+              "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\TBP.Infrastructure.csproj": {
+                "projectPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\TBP.Infrastructure.csproj"
               }
             }
           }
@@ -55,224 +56,20 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "dependencies": {
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
-              "version": "[9.0.7, )"
-            }
-          },
-          "imports": [
-            "net461",
-            "net462",
-            "net47",
-            "net471",
-            "net472",
-            "net48",
-            "net481"
-          ],
-          "assetTargetFallback": true,
-          "warn": true,
-          "frameworkReferences": {
-            "Microsoft.AspNetCore.App": {
-              "privateAssets": "none"
+              "version": "[9.0.0, )"
             },
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
-        }
-      }
-    },
-    "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj": {
-      "version": "1.0.0",
-      "restore": {
-        "projectUniqueName": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj",
-        "projectName": "TBP.Application",
-        "projectPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj",
-        "packagesPath": "C:\\Users\\sh\\.nuget\\packages\\",
-        "outputPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\obj\\",
-        "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
-        "configFilePaths": [
-          "C:\\Users\\sh\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
-        ],
-        "originalTargetFrameworks": [
-          "net9.0"
-        ],
-        "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
-          "https://api.nuget.org/v3/index.json": {}
-        },
-        "frameworks": {
-          "net9.0": {
-            "targetAlias": "net9.0",
-            "projectReferences": {
-              "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\TBP.Domain.csproj": {
-                "projectPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\TBP.Domain.csproj"
-              }
-            }
-          }
-        },
-        "warningProperties": {
-          "warnAsError": [
-            "NU1605"
-          ]
-        },
-        "restoreAuditProperties": {
-          "enableAudit": "true",
-          "auditLevel": "low",
-          "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
-      },
-      "frameworks": {
-        "net9.0": {
-          "targetAlias": "net9.0",
-          "imports": [
-            "net461",
-            "net462",
-            "net47",
-            "net471",
-            "net472",
-            "net48",
-            "net481"
-          ],
-          "assetTargetFallback": true,
-          "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
-        }
-      }
-    },
-    "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Contracts\\TBP.Contracts.csproj": {
-      "version": "1.0.0",
-      "restore": {
-        "projectUniqueName": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Contracts\\TBP.Contracts.csproj",
-        "projectName": "TBP.Contracts",
-        "projectPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Contracts\\TBP.Contracts.csproj",
-        "packagesPath": "C:\\Users\\sh\\.nuget\\packages\\",
-        "outputPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Contracts\\obj\\",
-        "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
-        "configFilePaths": [
-          "C:\\Users\\sh\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
-        ],
-        "originalTargetFrameworks": [
-          "net9.0"
-        ],
-        "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
-          "https://api.nuget.org/v3/index.json": {}
-        },
-        "frameworks": {
-          "net9.0": {
-            "targetAlias": "net9.0",
-            "projectReferences": {}
-          }
-        },
-        "warningProperties": {
-          "warnAsError": [
-            "NU1605"
-          ]
-        },
-        "restoreAuditProperties": {
-          "enableAudit": "true",
-          "auditLevel": "low",
-          "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
-      },
-      "frameworks": {
-        "net9.0": {
-          "targetAlias": "net9.0",
-          "imports": [
-            "net461",
-            "net462",
-            "net47",
-            "net471",
-            "net472",
-            "net48",
-            "net481"
-          ],
-          "assetTargetFallback": true,
-          "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
-        }
-      }
-    },
-    "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\TBP.Domain.csproj": {
-      "version": "1.0.0",
-      "restore": {
-        "projectUniqueName": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\TBP.Domain.csproj",
-        "projectName": "TBP.Domain",
-        "projectPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\TBP.Domain.csproj",
-        "packagesPath": "C:\\Users\\sh\\.nuget\\packages\\",
-        "outputPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\obj\\",
-        "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
-        "configFilePaths": [
-          "C:\\Users\\sh\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
-        ],
-        "originalTargetFrameworks": [
-          "net9.0"
-        ],
-        "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
-          "https://api.nuget.org/v3/index.json": {}
-        },
-        "frameworks": {
-          "net9.0": {
-            "targetAlias": "net9.0",
-            "projectReferences": {}
-          }
-        },
-        "warningProperties": {
-          "warnAsError": [
-            "NU1605"
-          ]
-        },
-        "restoreAuditProperties": {
-          "enableAudit": "true",
-          "auditLevel": "low",
-          "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
-      },
-      "frameworks": {
-        "net9.0": {
-          "targetAlias": "net9.0",
-          "dependencies": {
-            "MediatR": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
               "target": "Package",
               "version": "[9.0.0, )"
             }
@@ -288,23 +85,40 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            }
+          ],
           "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\TBP.Infrastructure.csproj": {
+    "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\TBP.Infrastructure.csproj",
-        "projectName": "TBP.Infrastructure",
-        "projectPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\TBP.Infrastructure.csproj",
+        "projectUniqueName": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj",
+        "projectName": "TBP.Application",
+        "projectPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj",
         "packagesPath": "C:\\Users\\sh\\.nuget\\packages\\",
-        "outputPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\obj\\",
+        "outputPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -324,10 +138,11 @@
         },
         "frameworks": {
           "net9.0": {
+            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {
-              "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj": {
-                "projectPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj"
+              "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\TBP.Domain.csproj": {
+                "projectPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\TBP.Domain.csproj"
               }
             }
           }
@@ -342,10 +157,107 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[12.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Contracts\\TBP.Contracts.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Contracts\\TBP.Contracts.csproj",
+        "projectName": "TBP.Contracts",
+        "projectPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Contracts\\TBP.Contracts.csproj",
+        "packagesPath": "C:\\Users\\sh\\.nuget\\packages\\",
+        "outputPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Contracts\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\sh\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "framework": "net9.0",
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "imports": [
             "net461",
@@ -358,12 +270,228 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\TBP.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\TBP.Domain.csproj",
+        "projectName": "TBP.Domain",
+        "projectPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\TBP.Domain.csproj",
+        "packagesPath": "C:\\Users\\sh\\.nuget\\packages\\",
+        "outputPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\sh\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "framework": "net9.0",
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "net9.0": {
+          "framework": "net9.0",
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[14.2.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\TBP.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\TBP.Infrastructure.csproj",
+        "projectName": "TBP.Infrastructure",
+        "projectPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\TBP.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\sh\\.nuget\\packages\\",
+        "outputPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\sh\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "framework": "net9.0",
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj": {
+                "projectPath": "d:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\TBP.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "net9.0": {
+          "framework": "net9.0",
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.AspNetCore.Authorization": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.Extensions.Caching.Hybrid": {
+              "target": "Package",
+              "version": "[10.10.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.20, 9.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

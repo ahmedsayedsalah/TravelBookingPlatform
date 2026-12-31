@@ -1,0 +1,1485 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.api\\tbp.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|solutionrelative:src\\tbp.api\\tbp.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\queries\\hotelavailablerooms\\gethotelavailableroomsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\queries\\hotelavailablerooms\\gethotelavailableroomsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\common\\behaviours\\cachingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\common\\behaviours\\cachingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\common\\behaviours\\validationbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\common\\behaviours\\validationbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.api\\controllers\\hotelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|solutionrelative:src\\tbp.api\\controllers\\hotelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5330617A-3B69-4A7B-9F99-750B3FC7973E}|src\\TBP.Infrastructure\\TBP.Infrastructure.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.infrastructure\\data\\applicationdbcontextinitialiser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5330617A-3B69-4A7B-9F99-750B3FC7973E}|src\\TBP.Infrastructure\\TBP.Infrastructure.csproj|solutionrelative:src\\tbp.infrastructure\\data\\applicationdbcontextinitialiser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\profiles\\hotelprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\profiles\\hotelprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\queries\\hotelavailablerooms\\gethotelavailableroomsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\queries\\hotelavailablerooms\\gethotelavailableroomsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\dtos\\roomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\dtos\\roomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\bookings\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\bookings\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\dtos\\hoteldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\dtos\\hoteldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\commands\\create\\createhotelcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\commands\\create\\createhotelcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\queries\\gethotels\\gethotelsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\queries\\gethotels\\gethotelsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\discounts\\dtos\\roomtypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\discounts\\dtos\\roomtypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\queries\\gethotels\\gethotelsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\queries\\gethotels\\gethotelsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\cities\\dtos\\citydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\cities\\dtos\\citydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\cities\\queries\\getall\\getcitiesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\cities\\queries\\getall\\getcitiesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\cities\\queries\\getall\\getcitiesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\cities\\queries\\getall\\getcitiesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.api\\controllers\\citiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|solutionrelative:src\\tbp.api\\controllers\\citiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\city\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\city\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\cities\\profiles\\cityprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\cities\\profiles\\cityprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.api\\controllers\\guestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|solutionrelative:src\\tbp.api\\controllers\\guestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\cities\\queries\\getbyid\\getcitybyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\cities\\queries\\getbyid\\getcitybyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\bookings\\queries\\getrecentlyvisitedhotelsforguest\\getrecentlyvisitedhotelsforguestqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\bookings\\queries\\getrecentlyvisitedhotelsforguest\\getrecentlyvisitedhotelsforguestqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\bookings\\queries\\getrecentlyvisitedhotelsforguest\\getrecentlyvisitedhotelsforguestquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\bookings\\queries\\getrecentlyvisitedhotelsforguest\\getrecentlyvisitedhotelsforguestquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\cities\\queries\\getbyid\\getcitybyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\cities\\queries\\getbyid\\getcitybyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\queries\\search\\hotelsearchqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\queries\\search\\hotelsearchqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\common\\models\\pginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\common\\models\\pginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\common\\models\\pagedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\common\\models\\pagedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\cities\\queries\\gettrending\\gettrendingcitiesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\cities\\queries\\gettrending\\gettrendingcitiesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\queries\\search\\hotelsearchquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\queries\\search\\hotelsearchquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.api\\controllers\\homecontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|solutionrelative:src\\tbp.api\\controllers\\homecontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\cities\\queries\\gettrending\\gettrendingcitiesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\cities\\queries\\gettrending\\gettrendingcitiesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\common\\utils\\discountutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\common\\utils\\discountutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\queries\\featureddeals\\getfeatureddealsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\queries\\featureddeals\\getfeatureddealsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.api\\controllers\\roomtypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|solutionrelative:src\\tbp.api\\controllers\\roomtypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\discounts\\discounterrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\discounts\\discounterrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\discounts\\discount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\discounts\\discount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\discounts\\commands\\create\\creatediscountcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\discounts\\commands\\create\\creatediscountcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\discounts\\commands\\update\\updatediscountcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\discounts\\commands\\update\\updatediscountcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\discounts\\commands\\update\\updatediscountcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\discounts\\commands\\update\\updatediscountcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\discounts\\commands\\delete\\deletediscountcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\discounts\\commands\\delete\\deletediscountcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\discounts\\commands\\delete\\deletediscountcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\discounts\\commands\\delete\\deletediscountcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5330617A-3B69-4A7B-9F99-750B3FC7973E}|src\\TBP.Infrastructure\\TBP.Infrastructure.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.infrastructure\\data\\configrations\\discountconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5330617A-3B69-4A7B-9F99-750B3FC7973E}|src\\TBP.Infrastructure\\TBP.Infrastructure.csproj|solutionrelative:src\\tbp.infrastructure\\data\\configrations\\discountconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\queries\\featureddeals\\getfeatureddealsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\queries\\featureddeals\\getfeatureddealsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\dtos\\featureddealdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\dtos\\featureddealdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\commands\\create\\createhotelcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\commands\\create\\createhotelcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\dtos\\hotelsearchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\dtos\\hotelsearchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|solutionrelative:src\\tbp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TravelAndAccommodationBooking/True/SqlTable/dbo.Bookings.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\hotel\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\hotel\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\discounts\\roomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\discounts\\roomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\bookings\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\bookings\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\commands\\update\\updatehotelcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\commands\\update\\updatehotelcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\commands\\create\\createhotelcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\commands\\create\\createhotelcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.api\\controllers\\apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D52C2667-0239-43B5-A356-787F5C8BE0A5}|src\\TBP.API\\TBP.API.csproj|solutionrelative:src\\tbp.api\\controllers\\apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\bookings\\commands\\cancel\\cancelbookingforauthenticatedguestcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\bookings\\commands\\cancel\\cancelbookingforauthenticatedguestcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\bookings\\bookingerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\bookings\\bookingerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\bookings\\commands\\reserve\\reservebookingcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\bookings\\commands\\reserve\\reservebookingcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\queries\\getbyid\\gethotelbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\queries\\getbyid\\gethotelbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\roomamentitiescqrs\\queries\\getbyid\\getroomamentitybyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\roomamentitiescqrs\\queries\\getbyid\\getroomamentitybyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\roomamentitiescqrs\\commands\\update\\updateroomamentitiescommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\roomamentitiescqrs\\commands\\update\\updateroomamentitiescommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\roomamentitiescqrs\\commands\\patch\\patchroomamentitiescommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\roomamentitiescqrs\\commands\\patch\\patchroomamentitiescommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\roomamentitiesdom\\roomamentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\roomamentitiesdom\\roomamentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\roomamentitiesdom\\roomamentitieserrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\roomamentitiesdom\\roomamentitieserrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\roomamentitiescqrs\\commands\\create\\createroomamentitiescommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\roomamentitiescqrs\\commands\\create\\createroomamentitiescommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\discounts\\commands\\create\\creatediscountcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\discounts\\commands\\create\\creatediscountcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\owners\\queries\\getbyid\\getownerbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\owners\\queries\\getbyid\\getownerbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\owners\\commands\\update\\updateownercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\owners\\commands\\update\\updateownercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\cities\\commands\\update\\updatecitycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\cities\\commands\\update\\updatecitycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\owners\\commands\\create\\createownercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\owners\\commands\\create\\createownercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\city\\cityerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\city\\cityerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\cities\\commands\\create\\createcitycommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\cities\\commands\\create\\createcitycommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\cities\\commands\\create\\createcitycommandhanlder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\cities\\commands\\create\\createcitycommandhanlder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\roomamentitiescqrs\\commands\\update\\updateroomamentitiescommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\roomamentitiescqrs\\commands\\update\\updateroomamentitiescommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\roomamentitiescqrs\\commands\\patch\\patchroomamentitiescommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\roomamentitiescqrs\\commands\\patch\\patchroomamentitiescommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\roomamentitiescqrs\\commands\\delete\\deleteroomamentitiescommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\roomamentitiescqrs\\commands\\delete\\deleteroomamentitiescommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\roomamentitiescqrs\\commands\\create\\createroomamentitiescommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\roomamentitiescqrs\\commands\\create\\createroomamentitiescommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\owners\\commands\\update\\updateownercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\owners\\commands\\update\\updateownercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\owners\\commands\\create\\createownercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\owners\\commands\\create\\createownercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\hotels\\commands\\update\\updatehotelcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\hotels\\commands\\update\\updatehotelcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\features\\cities\\commands\\update\\updatecitycommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\features\\cities\\commands\\update\\updatecitycommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458216CB-C8A5-41B4-B39B-C289485C6A5D}|src\\TBP.Application\\TBP.Application.csproj|solutionrelative:src\\tbp.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5330617A-3B69-4A7B-9F99-750B3FC7973E}|src\\TBP.Infrastructure\\TBP.Infrastructure.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.infrastructure\\identity\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5330617A-3B69-4A7B-9F99-750B3FC7973E}|src\\TBP.Infrastructure\\TBP.Infrastructure.csproj|solutionrelative:src\\tbp.infrastructure\\identity\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\bookings\\roomerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\bookings\\roomerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\discounts\\roomtypeerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\discounts\\roomtypeerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\owner\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\owner\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\owner\\ownererrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\owner\\ownererrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.domain\\entities\\hotel\\hotelerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B077A93-4829-40AA-A423-72E9630F28FE}|src\\TBP.Domain\\TBP.Domain.csproj|solutionrelative:src\\tbp.domain\\entities\\hotel\\hotelerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5330617A-3B69-4A7B-9F99-750B3FC7973E}|src\\TBP.Infrastructure\\TBP.Infrastructure.csproj|d:\\web\\backend\\projects\\webapi\\travelbookingplatform\\src\\tbp.infrastructure\\data\\interceptors\\auditableentityinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5330617A-3B69-4A7B-9F99-750B3FC7973E}|src\\TBP.Infrastructure\\TBP.Infrastructure.csproj|solutionrelative:src\\tbp.infrastructure\\data\\interceptors\\auditableentityinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 92,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4a9b7e51-aa16-11d0-a8c5-00a0c921a4d2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RoomDto.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Dtos\\RoomDto.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Dtos\\RoomDto.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Dtos\\RoomDto.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Dtos\\RoomDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:46:29.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetHotelAvailableRoomsQueryHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\HotelAvailableRooms\\GetHotelAvailableRoomsQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Queries\\HotelAvailableRooms\\GetHotelAvailableRoomsQueryHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\HotelAvailableRooms\\GetHotelAvailableRoomsQueryHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Queries\\HotelAvailableRooms\\GetHotelAvailableRoomsQueryHandler.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:37:35.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetHotelAvailableRoomsQuery.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\HotelAvailableRooms\\GetHotelAvailableRoomsQuery.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Queries\\HotelAvailableRooms\\GetHotelAvailableRoomsQuery.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\HotelAvailableRooms\\GetHotelAvailableRoomsQuery.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Queries\\HotelAvailableRooms\\GetHotelAvailableRoomsQuery.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAApwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:37:33.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HotelsController.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Controllers\\HotelsController.cs",
+              "RelativeDocumentMoniker": "src\\TBP.API\\Controllers\\HotelsController.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Controllers\\HotelsController.cs",
+              "RelativeToolTip": "src\\TBP.API\\Controllers\\HotelsController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAlwDQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T17:32:19.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CityProfile.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Profiles\\CityProfile.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Cities\\Profiles\\CityProfile.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Profiles\\CityProfile.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Cities\\Profiles\\CityProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T11:40:36.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HotelProfile.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Profiles\\HotelProfile.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Profiles\\HotelProfile.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Profiles\\HotelProfile.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Profiles\\HotelProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T11:40:15.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RoomTypeDto.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Dtos\\RoomTypeDto.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Discounts\\Dtos\\RoomTypeDto.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Dtos\\RoomTypeDto.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Discounts\\Dtos\\RoomTypeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T17:24:11.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GetRecentlyVisitedHotelsForGuestQueryHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Bookings\\Queries\\GetRecentlyVisitedHotelsForGuest\\GetRecentlyVisitedHotelsForGuestQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Bookings\\Queries\\GetRecentlyVisitedHotelsForGuest\\GetRecentlyVisitedHotelsForGuestQueryHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Bookings\\Queries\\GetRecentlyVisitedHotelsForGuest\\GetRecentlyVisitedHotelsForGuestQueryHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Bookings\\Queries\\GetRecentlyVisitedHotelsForGuest\\GetRecentlyVisitedHotelsForGuestQueryHandler.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAlwCYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T17:21:24.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GetRecentlyVisitedHotelsForGuestQuery.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Bookings\\Queries\\GetRecentlyVisitedHotelsForGuest\\GetRecentlyVisitedHotelsForGuestQuery.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Bookings\\Queries\\GetRecentlyVisitedHotelsForGuest\\GetRecentlyVisitedHotelsForGuestQuery.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Bookings\\Queries\\GetRecentlyVisitedHotelsForGuest\\GetRecentlyVisitedHotelsForGuestQuery.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Bookings\\Queries\\GetRecentlyVisitedHotelsForGuest\\GetRecentlyVisitedHotelsForGuestQuery.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAhwAwAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T17:20:59.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GetCityByIdQuery.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Queries\\GetById\\GetCityByIdQuery.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Cities\\Queries\\GetById\\GetCityByIdQuery.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Queries\\GetById\\GetCityByIdQuery.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Cities\\Queries\\GetById\\GetCityByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T17:09:34.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PageData.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Common\\Models\\PageData.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Common\\Models\\PageData.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Common\\Models\\PageData.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Common\\Models\\PageData.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T17:00:15.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DiscountConfiguration.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\Data\\Configrations\\DiscountConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Infrastructure\\Data\\Configrations\\DiscountConfiguration.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\Data\\Configrations\\DiscountConfiguration.cs",
+              "RelativeToolTip": "src\\TBP.Infrastructure\\Data\\Configrations\\DiscountConfiguration.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA+wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T13:40:54.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FeaturedDealDto.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Dtos\\FeaturedDealDto.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Dtos\\FeaturedDealDto.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Dtos\\FeaturedDealDto.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Dtos\\FeaturedDealDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAawAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T17:52:40.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GetFeaturedDealsQueryHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\FeaturedDeals\\GetFeaturedDealsQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Queries\\FeaturedDeals\\GetFeaturedDealsQueryHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\FeaturedDeals\\GetFeaturedDealsQueryHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Queries\\FeaturedDeals\\GetFeaturedDealsQueryHandler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T17:43:00.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "GetFeaturedDealsQuery.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\FeaturedDeals\\GetFeaturedDealsQuery.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Queries\\FeaturedDeals\\GetFeaturedDealsQuery.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\FeaturedDeals\\GetFeaturedDealsQuery.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Queries\\FeaturedDeals\\GetFeaturedDealsQuery.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAawAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T17:42:58.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\TBP.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\TBP.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-25T17:20:20.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "dbo.Bookings.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TravelAndAccommodationBooking/True/SqlTable/dbo.Bookings.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TravelAndAccommodationBooking/True/SqlTable/dbo.Bookings.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-25T16:15:17.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "HotelSearchResult.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Dtos\\HotelSearchResult.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Dtos\\HotelSearchResult.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Dtos\\HotelSearchResult.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Dtos\\HotelSearchResult.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T18:01:47.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HotelSearchQueryHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\Search\\HotelSearchQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Queries\\Search\\HotelSearchQueryHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\Search\\HotelSearchQueryHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Queries\\Search\\HotelSearchQueryHandler.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAGoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T17:56:54.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HotelSearchQuery.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\Search\\HotelSearchQuery.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Queries\\Search\\HotelSearchQuery.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\Search\\HotelSearchQuery.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Queries\\Search\\HotelSearchQuery.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAawAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T17:56:53.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Pginatedlist.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Common\\Models\\Pginatedlist.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Common\\Models\\Pginatedlist.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Common\\Models\\Pginatedlist.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Common\\Models\\Pginatedlist.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAawA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T17:46:42.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetCitiesQuery.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Queries\\GetAll\\GetCitiesQuery.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Cities\\Queries\\GetAll\\GetCitiesQuery.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Queries\\GetAll\\GetCitiesQuery.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Cities\\Queries\\GetAll\\GetCitiesQuery.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:44:56.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetHotelsQueryHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\GetHotels\\GetHotelsQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Queries\\GetHotels\\GetHotelsQueryHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\GetHotels\\GetHotelsQueryHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Queries\\GetHotels\\GetHotelsQueryHandler.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAowCgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:43:19.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetHotelsQuery.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\GetHotels\\GetHotelsQuery.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Queries\\GetHotels\\GetHotelsQuery.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\GetHotels\\GetHotelsQuery.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Queries\\GetHotels\\GetHotelsQuery.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:43:12.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateHotelCommand.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Commands\\Create\\CreateHotelCommand.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Commands\\Create\\CreateHotelCommand.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Commands\\Create\\CreateHotelCommand.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Commands\\Create\\CreateHotelCommand.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:42:12.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HotelDto.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Dtos\\HotelDto.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Dtos\\HotelDto.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Dtos\\HotelDto.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Dtos\\HotelDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:37:24.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CityDto.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Dtos\\CityDto.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Cities\\Dtos\\CityDto.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Dtos\\CityDto.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Cities\\Dtos\\CityDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:34:06.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GetTrendingCitiesQueryHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Queries\\GetTrending\\GetTrendingCitiesQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Cities\\Queries\\GetTrending\\GetTrendingCitiesQueryHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Queries\\GetTrending\\GetTrendingCitiesQueryHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Cities\\Queries\\GetTrending\\GetTrendingCitiesQueryHandler.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:32:12.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GetTrendingCitiesQuery.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Queries\\GetTrending\\GetTrendingCitiesQuery.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Cities\\Queries\\GetTrending\\GetTrendingCitiesQuery.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Queries\\GetTrending\\GetTrendingCitiesQuery.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Cities\\Queries\\GetTrending\\GetTrendingCitiesQuery.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAawAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:32:12.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ApiController.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Controllers\\ApiController.cs",
+              "RelativeDocumentMoniker": "src\\TBP.API\\Controllers\\ApiController.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Controllers\\ApiController.cs",
+              "RelativeToolTip": "src\\TBP.API\\Controllers\\ApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:27:37.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HomeControllers.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Controllers\\HomeControllers.cs",
+              "RelativeDocumentMoniker": "src\\TBP.API\\Controllers\\HomeControllers.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Controllers\\HomeControllers.cs",
+              "RelativeToolTip": "src\\TBP.API\\Controllers\\HomeControllers.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwBcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:26:08.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ReserveBookingCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Bookings\\Commands\\Reserve\\ReserveBookingCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Bookings\\Commands\\Reserve\\ReserveBookingCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Bookings\\Commands\\Reserve\\ReserveBookingCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Bookings\\Commands\\Reserve\\ReserveBookingCommandHandler.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAgwEwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T12:34:59.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "GetHotelByIdQueryHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\GetById\\GetHotelByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Queries\\GetById\\GetHotelByIdQueryHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Queries\\GetById\\GetHotelByIdQueryHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Queries\\GetById\\GetHotelByIdQueryHandler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwB4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T12:33:13.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "UpdateHotelCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Commands\\Update\\UpdateHotelCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Commands\\Update\\UpdateHotelCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Commands\\Update\\UpdateHotelCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Commands\\Update\\UpdateHotelCommandHandler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwDYAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T12:30:03.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CreateHotelCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Commands\\Create\\CreateHotelCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Commands\\Create\\CreateHotelCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Commands\\Create\\CreateHotelCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Commands\\Create\\CreateHotelCommandHandler.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T12:27:47.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "GetRoomAmentityByIdQueryHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Queries\\GetById\\GetRoomAmentityByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Queries\\GetById\\GetRoomAmentityByIdQueryHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Queries\\GetById\\GetRoomAmentityByIdQueryHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Queries\\GetById\\GetRoomAmentityByIdQueryHandler.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAA3wCkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T12:25:56.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "UpdateRoomAmentitiesCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Update\\UpdateRoomAmentitiesCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Update\\UpdateRoomAmentitiesCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Update\\UpdateRoomAmentitiesCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Update\\UpdateRoomAmentitiesCommandHandler.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwCoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T12:24:00.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "PatchRoomAmentitiesCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Patch\\PatchRoomAmentitiesCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Patch\\PatchRoomAmentitiesCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Patch\\PatchRoomAmentitiesCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Patch\\PatchRoomAmentitiesCommandHandler.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwDMAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T12:16:51.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "CreateRoomAmentitiesCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Create\\CreateRoomAmentitiesCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Create\\CreateRoomAmentitiesCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Create\\CreateRoomAmentitiesCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Create\\CreateRoomAmentitiesCommandHandler.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T12:15:17.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DeleteDiscountCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Commands\\Delete\\DeleteDiscountCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Discounts\\Commands\\Delete\\DeleteDiscountCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Commands\\Delete\\DeleteDiscountCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Discounts\\Commands\\Delete\\DeleteDiscountCommandHandler.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAYwB8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T12:13:49.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UpdateDiscountCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Commands\\Update\\UpdateDiscountCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Discounts\\Commands\\Update\\UpdateDiscountCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Commands\\Update\\UpdateDiscountCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Discounts\\Commands\\Update\\UpdateDiscountCommandHandler.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAApwEMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T12:11:27.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "CreateDiscountCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Commands\\Create\\CreateDiscountCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Discounts\\Commands\\Create\\CreateDiscountCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Commands\\Create\\CreateDiscountCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Discounts\\Commands\\Create\\CreateDiscountCommandHandler.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T11:58:33.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "GetOwnerByIdQueryHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Owners\\Queries\\GetById\\GetOwnerByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Owners\\Queries\\GetById\\GetOwnerByIdQueryHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Owners\\Queries\\GetById\\GetOwnerByIdQueryHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Owners\\Queries\\GetById\\GetOwnerByIdQueryHandler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwBwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T11:56:36.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "UpdateOwnerCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Owners\\Commands\\Update\\UpdateOwnerCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Owners\\Commands\\Update\\UpdateOwnerCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Owners\\Commands\\Update\\UpdateOwnerCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Owners\\Commands\\Update\\UpdateOwnerCommandHandler.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAQwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T11:51:33.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GetCityByIdQueryHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Queries\\GetById\\GetCityByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Cities\\Queries\\GetById\\GetCityByIdQueryHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Queries\\GetById\\GetCityByIdQueryHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Cities\\Queries\\GetById\\GetCityByIdQueryHandler.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T11:45:21.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "CreateOwnerCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Owners\\Commands\\Create\\CreateOwnerCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Owners\\Commands\\Create\\CreateOwnerCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Owners\\Commands\\Create\\CreateOwnerCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Owners\\Commands\\Create\\CreateOwnerCommandHandler.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwC4AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:22:02.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "UpdateRoomAmentitiesCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Update\\UpdateRoomAmentitiesCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Update\\UpdateRoomAmentitiesCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Update\\UpdateRoomAmentitiesCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Update\\UpdateRoomAmentitiesCommandValidator.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:09:02.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "PatchRoomAmentitiesCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Patch\\PatchRoomAmentitiesCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Patch\\PatchRoomAmentitiesCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Patch\\PatchRoomAmentitiesCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Patch\\PatchRoomAmentitiesCommandValidator.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:06:23.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "DeleteRoomAmentitiesCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Delete\\DeleteRoomAmentitiesCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Delete\\DeleteRoomAmentitiesCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Delete\\DeleteRoomAmentitiesCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Delete\\DeleteRoomAmentitiesCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:04:46.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "CreateRoomAmentitiesCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Create\\CreateRoomAmentitiesCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Create\\CreateRoomAmentitiesCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Create\\CreateRoomAmentitiesCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\RoomAmentitiesCQRS\\Commands\\Create\\CreateRoomAmentitiesCommandValidator.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:04:01.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "UpdateOwnerCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Owners\\Commands\\Update\\UpdateOwnerCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Owners\\Commands\\Update\\UpdateOwnerCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Owners\\Commands\\Update\\UpdateOwnerCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Owners\\Commands\\Update\\UpdateOwnerCommandValidator.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:03:08.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "CreateOwnerCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Owners\\Commands\\Create\\CreateOwnerCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Owners\\Commands\\Create\\CreateOwnerCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Owners\\Commands\\Create\\CreateOwnerCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Owners\\Commands\\Create\\CreateOwnerCommandValidator.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwBgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:00:18.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UpdateDiscountCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Commands\\Update\\UpdateDiscountCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Discounts\\Commands\\Update\\UpdateDiscountCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Commands\\Update\\UpdateDiscountCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Discounts\\Commands\\Update\\UpdateDiscountCommandValidator.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:59:40.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DeleteDiscountCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Commands\\Delete\\DeleteDiscountCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Discounts\\Commands\\Delete\\DeleteDiscountCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Commands\\Delete\\DeleteDiscountCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Discounts\\Commands\\Delete\\DeleteDiscountCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:58:54.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CreateDiscountCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Commands\\Create\\CreateDiscountCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Discounts\\Commands\\Create\\CreateDiscountCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Discounts\\Commands\\Create\\CreateDiscountCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Discounts\\Commands\\Create\\CreateDiscountCommandValidator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA8wBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:54:33.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "UpdateHotelCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Commands\\Update\\UpdateHotelCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Commands\\Update\\UpdateHotelCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Commands\\Update\\UpdateHotelCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Commands\\Update\\UpdateHotelCommandValidator.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:52:48.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CreateHotelCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Commands\\Create\\CreateHotelCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Hotels\\Commands\\Create\\CreateHotelCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Hotels\\Commands\\Create\\CreateHotelCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Hotels\\Commands\\Create\\CreateHotelCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:50:01.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "UpdateCityCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Commands\\Update\\UpdateCityCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Cities\\Commands\\Update\\UpdateCityCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Commands\\Update\\UpdateCityCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Cities\\Commands\\Update\\UpdateCityCommandValidator.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwBoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:47:47.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "CreateCityCommandHanlder.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Commands\\Create\\CreateCityCommandHanlder.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Cities\\Commands\\Create\\CreateCityCommandHanlder.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Commands\\Create\\CreateCityCommandHanlder.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Cities\\Commands\\Create\\CreateCityCommandHanlder.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:38:04.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CitiesController.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Controllers\\CitiesController.cs",
+              "RelativeDocumentMoniker": "src\\TBP.API\\Controllers\\CitiesController.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Controllers\\CitiesController.cs",
+              "RelativeToolTip": "src\\TBP.API\\Controllers\\CitiesController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:38:04.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "UpdateCityCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Commands\\Update\\UpdateCityCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Cities\\Commands\\Update\\UpdateCityCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Commands\\Update\\UpdateCityCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Cities\\Commands\\Update\\UpdateCityCommandHandler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:38:04.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetCitiesQueryHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Queries\\GetAll\\GetCitiesQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Cities\\Queries\\GetAll\\GetCitiesQueryHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Queries\\GetAll\\GetCitiesQueryHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Cities\\Queries\\GetAll\\GetCitiesQueryHandler.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwBsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:38:04.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RoomTypesController.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Controllers\\RoomTypesController.cs",
+              "RelativeDocumentMoniker": "src\\TBP.API\\Controllers\\RoomTypesController.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Controllers\\RoomTypesController.cs",
+              "RelativeToolTip": "src\\TBP.API\\Controllers\\RoomTypesController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAwCQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:38:04.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DiscountUtils.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Common\\Utils\\DiscountUtils.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Common\\Utils\\DiscountUtils.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Common\\Utils\\DiscountUtils.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Common\\Utils\\DiscountUtils.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAawAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:38:04.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CancelBookingForAuthenticatedGuestCommandHandler.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Bookings\\Commands\\Cancel\\CancelBookingForAuthenticatedGuestCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Bookings\\Commands\\Cancel\\CancelBookingForAuthenticatedGuestCommandHandler.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Bookings\\Commands\\Cancel\\CancelBookingForAuthenticatedGuestCommandHandler.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Bookings\\Commands\\Cancel\\CancelBookingForAuthenticatedGuestCommandHandler.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwDEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:38:04.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ValidationBehaviour.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Common\\Behaviours\\ValidationBehaviour.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Common\\Behaviours\\ValidationBehaviour.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Common\\Behaviours\\ValidationBehaviour.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Common\\Behaviours\\ValidationBehaviour.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwBQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T12:48:56.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\DependencyInjection.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\TBP.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T12:37:58.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "CreateCityCommandValidator.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Commands\\Create\\CreateCityCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Features\\Cities\\Commands\\Create\\CreateCityCommandValidator.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Features\\Cities\\Commands\\Create\\CreateCityCommandValidator.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Features\\Cities\\Commands\\Create\\CreateCityCommandValidator.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAawBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T12:12:19.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\Identity\\AppUser.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Infrastructure\\Identity\\AppUser.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\Identity\\AppUser.cs",
+              "RelativeToolTip": "src\\TBP.Infrastructure\\Identity\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T11:17:14.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Bookings\\Booking.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\Bookings\\Booking.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Bookings\\Booking.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\Bookings\\Booking.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwBEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:31:07.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Bookings\\Room.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\Bookings\\Room.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Bookings\\Room.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\Bookings\\Room.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA9wBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:28:37.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Discount.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Discounts\\Discount.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\Discounts\\Discount.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Discounts\\Discount.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\Discounts\\Discount.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwvzYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:25:32.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Hotel\\Hotel.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\Hotel\\Hotel.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Hotel\\Hotel.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\Hotel\\Hotel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:17:19.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "RoomAmentities.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\RoomAmentitiesDom\\RoomAmentities.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\RoomAmentitiesDom\\RoomAmentities.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\RoomAmentitiesDom\\RoomAmentities.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\RoomAmentitiesDom\\RoomAmentities.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:11:19.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "RoomAmentitiesErrors.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\RoomAmentitiesDom\\RoomAmentitiesErrors.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\RoomAmentitiesDom\\RoomAmentitiesErrors.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\RoomAmentitiesDom\\RoomAmentitiesErrors.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\RoomAmentitiesDom\\RoomAmentitiesErrors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:06:11.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "RoomErrors.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Bookings\\RoomErrors.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\Bookings\\RoomErrors.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Bookings\\RoomErrors.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\Bookings\\RoomErrors.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:05:49.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "BookingErrors.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Bookings\\BookingErrors.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\Bookings\\BookingErrors.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Bookings\\BookingErrors.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\Bookings\\BookingErrors.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:05:39.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "RoomType.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Discounts\\RoomType.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\Discounts\\RoomType.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Discounts\\RoomType.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\Discounts\\RoomType.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:05:09.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "RoomTypeErrors.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Discounts\\RoomTypeErrors.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\Discounts\\RoomTypeErrors.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Discounts\\RoomTypeErrors.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\Discounts\\RoomTypeErrors.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:05:03.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DiscountErrors.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Discounts\\DiscountErrors.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\Discounts\\DiscountErrors.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Discounts\\DiscountErrors.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\Discounts\\DiscountErrors.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAawA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:04:51.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "HotelErrors.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Hotel\\HotelErrors.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\Hotel\\HotelErrors.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Hotel\\HotelErrors.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\Hotel\\HotelErrors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:04:21.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "OwnerErrors.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Owner\\OwnerErrors.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\Owner\\OwnerErrors.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Owner\\OwnerErrors.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\Owner\\OwnerErrors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:04:07.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Owner.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Owner\\Owner.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\Owner\\Owner.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\Owner\\Owner.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\Owner\\Owner.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwGYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T16:02:33.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "CityErrors.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\City\\CityErrors.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\City\\CityErrors.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\City\\CityErrors.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\City\\CityErrors.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T15:39:10.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "City.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\City\\City.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Domain\\Entities\\City\\City.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Domain\\Entities\\City\\City.cs",
+              "RelativeToolTip": "src\\TBP.Domain\\Entities\\City\\City.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAowEIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T15:38:53.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TBP.API.http",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\TBP.API.http",
+              "RelativeDocumentMoniker": "src\\TBP.API\\TBP.API.http",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\TBP.API.http",
+              "RelativeToolTip": "src\\TBP.API\\TBP.API.http",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAWwGIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-22T14:37:02.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContextInitialiser.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\Data\\ApplicationDbContextInitialiser.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Infrastructure\\Data\\ApplicationDbContextInitialiser.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\Data\\ApplicationDbContextInitialiser.cs",
+              "RelativeToolTip": "src\\TBP.Infrastructure\\Data\\ApplicationDbContextInitialiser.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAtwKsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:36:46.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "AuditableEntityInterceptor.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\Data\\Interceptors\\AuditableEntityInterceptor.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Infrastructure\\Data\\Interceptors\\AuditableEntityInterceptor.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Infrastructure\\Data\\Interceptors\\AuditableEntityInterceptor.cs",
+              "RelativeToolTip": "src\\TBP.Infrastructure\\Data\\Interceptors\\AuditableEntityInterceptor.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAASwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:35:39.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GuestsController.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Controllers\\GuestsController.cs",
+              "RelativeDocumentMoniker": "src\\TBP.API\\Controllers\\GuestsController.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.API\\Controllers\\GuestsController.cs",
+              "RelativeToolTip": "src\\TBP.API\\Controllers\\GuestsController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowEwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:35:40.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CachingBehavior.cs",
+              "DocumentMoniker": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Common\\Behaviours\\CachingBehavior.cs",
+              "RelativeDocumentMoniker": "src\\TBP.Application\\Common\\Behaviours\\CachingBehavior.cs",
+              "ToolTip": "D:\\web\\backend\\Projects\\WebApi\\TravelBookingPlatform\\src\\TBP.Application\\Common\\Behaviours\\CachingBehavior.cs",
+              "RelativeToolTip": "src\\TBP.Application\\Common\\Behaviours\\CachingBehavior.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA7wBUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:35:40.221Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

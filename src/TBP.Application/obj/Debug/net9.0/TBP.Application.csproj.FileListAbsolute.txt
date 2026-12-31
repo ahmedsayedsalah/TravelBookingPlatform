@@ -1,0 +1,16 @@
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\bin\Debug\net9.0\TBP.Application.deps.json
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\bin\Debug\net9.0\TBP.Application.dll
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\bin\Debug\net9.0\TBP.Application.pdb
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\bin\Debug\net9.0\TBP.Domain.dll
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\bin\Debug\net9.0\TBP.Domain.pdb
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\obj\Debug\net9.0\TBP.Application.csproj.AssemblyReference.cache
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\obj\Debug\net9.0\TBP.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\obj\Debug\net9.0\TBP.Application.AssemblyInfoInputs.cache
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\obj\Debug\net9.0\TBP.Application.AssemblyInfo.cs
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\obj\Debug\net9.0\TBP.Application.csproj.CoreCompileInputs.cache
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\obj\Debug\net9.0\TBP.Application.sourcelink.json
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\obj\Debug\net9.0\TBP.Appl.5B9317AC.Up2Date
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\obj\Debug\net9.0\TBP.Application.dll
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\obj\Debug\net9.0\refint\TBP.Application.dll
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\obj\Debug\net9.0\TBP.Application.pdb
+D:\web\backend\Projects\WebApi\TravelBookingPlatform\src\TBP.Application\obj\Debug\net9.0\ref\TBP.Application.dll

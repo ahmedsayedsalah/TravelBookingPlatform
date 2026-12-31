@@ -1,6 +1,185 @@
-@TBP.API_HostAddress = http://localhost:5019
+@address = http://localhost:5019
+@cityId = a46a7d4d-8438-4a07-ac25-7d25605cd69c
+@ownerId = a46a7d4d-8438-4a07-ac25-7d25605cd68c
+@hotelId = bfa4173d-7893-48b9-a497-5f4c7fb2492b
+@discountId = fc9dd6a3-6a21-474e-aa2c-8858527be653
+@roomTypeID= 5a5de3b8-3ed8-4f0a-bda9-cf73225a64a1
+@roomAmentityId= 72075631-53b7-483e-88f1-aba7797ae72a
+@roomId= 72075631-53b7-483e-88f1-aba7797ae62a
+@appUserId= aaf21a7d-8fc3-4c9f-8a8e-1eeec8dcd462
+@bookingId= 6709bd9b-28d9-4892-ab38-d483cc863503
 
-GET {{TBP.API_HostAddress}}/weatherforecast/
-Accept: application/json
+### Cities ###
+GET {{address}}/api/cities?search=New&includeHotels=true
+###
+
+GET {{address}}/api/cities/{{cityId}}
+###
+
+POST {{address}}/api/cities
+Content-Type: application/json
+{
+  "name": "",
+  "countryName": "Egypt",
+  "countryCode": "EGG",
+  "postCode": "1151177777777777777777777777777777"
+}
+###
+PUT {{address}}/api/cities
+Content-Type: application/json
+{
+  "id": "a46a7d4d-8438-4a07-ac25-7d25605cd69c",
+  "name": "Cairo",
+  "countryName": "Egypt",
+  "countryCode": "Eg",
+  "postCode": "11511"
+}
+####################################
+
+### Owners ###
+GET {{address}}/api/owners
+###
+
+GET {{address}}/api/owners/{{ownerId}}
+###
+
+POST {{address}}/api/owners
+Content-Type: application/json
+{
+   "firstName" : "Obada",
+   "lastName" : "Yahya",
+   "email" : "obadayahya.an@gmail.com",
+   "phoneNumber" : "0598231234"
+}
+###
+PUT {{address}}/api/owners
+Content-Type: application/json
+{
+  "id": "{{ownerId}}"
+  "firstName" : "Obada",
+   "lastName" : "Yahya",
+   "email" : "obadayahya.an@gmail.com",
+   "phoneNumber" : "0598231244"
+}
+####################################
+
+### Hotels ###
+GET {{address}}/api/hotels?search=cozy
+###
+
+GET {{address}}/api/hotels/{{hotelId}}
+###
+
+POST {{address}}/api/hotels
+Content-Type: application/json
+{
+  "cityId": "{{cityId}}",
+	"ownerId": "{{ownerId}}",
+	"name": "Luxury Inn",
+	"rating": 4,
+	"streetAddress": "123 Main Street",
+	"description": "A luxurious hotel with top-notch amenities.",
+	"phoneNumber": "1234567890",
+	"floorsNumber": "10"
+}
+###
+PUT {{address}}/api/hotels
+Content-Type: application/json
+{
+  "id": "{{hotelId}}"
+  "cityId": "{{cityId}}",
+	"ownerId": "{{ownerId}}",
+	"name": "Luxury Inn",
+	"rating": 4.5f,
+	"streetAddress": "123 Main Street",
+	"description": "A luxurious hotel with top-notch amenities changed.",
+	"phoneNumber": "1234567890",
+	"floorsNumber": "10"
+}
+###
+GET {{address}}/api/hotels/{{hotelId}}/available-rooms?checkInDate=2026-12-30T19:05:33Z&checkOutDate=2027-01-15T19:05:33Z
+####################################
+### Room Types ###
+GET {{address}}/api/room-types/{{roomTypeID}}/discounts
+###
+
+GET {{address}}/api/room-types/discounts/{{discountId}}
+###
+
+POST {{address}}/api/room-types/discounts
+Content-Type: application/json
+
+{
+  "roomTypeId": "{{roomTypeID}}",
+  "discountPercentage": 0.25,
+  "fromDate": "2026-12-26T19:05:53Z",
+  "endDate": "2027-01-11T19:05:53Z"
+}
+###
+# PUT {{address}}/api/room-types/discounts
+# Content-Type: application/json
+# {
+#   "id": "{{discountId}}",
+# 	"roomTypeId": "{{roomTypeID}}",
+#   "discountPercentage": 0.5,
+#   "fromDate": "2026-10-20T19:05:53Z",
+#   "endDate": "2026-10-25T19:05:53Z" 
+# }
+####################################
+### RoomAmentities ###
+GET {{address}}/api/room-amenities
+###
+
+GET {{address}}/api/room-amenities/{{roomAmentityId}}
+###
+
+POST {{address}}/api/room-amenities
+Content-Type: application/json
+{
+ "name": "High-Speed Wi-Fi",
+  "description": "Complimentary high-speed wireless internet access available in the entire room."
+}
+###
+PUT {{address}}/api/room-amenities
+Content-Type: application/json
+{
+  "id": "{{roomAmentityId}}",
+  "name": "High-Speed Wi-Fi 5G",
+  "description": "Complimentary high-speed wireless internet access available in the entire room."
+}
+###
+PATCH {{address}}/api/room-amenities
+Content-Type: application/json
+{
+  "id": "{{roomAmentityId}}",
+  "name": "High-Speed Wi-Fi 6G"
+}
+###
+DELETE {{address}}/api/room-amenities/{{roomAmentityId}}
+####################################
+### Guests ###
+GET {{address}}/api/guests
+###
+
+GET {{address}}/api/guests/bookings?count=6
+###
+
+POST {{address}}/api/guests/bookings
+Content-Type: application/json
+{
+  "roomId": "{{roomId}}",
+  "bookingDate": "2026-10-27T01:16:00Z",
+  "checkInDate": "2026-10-28T14:00:00Z"
+}
+###
+Delete {{address}}/api/guests/bookings/{{bookingId}}
+###
+GEt {{address}}/api/guests/{{appUserId}}/recently-visited-hotels
+####################################
+####################################
+# Home
+###
+GET {{address}}/api/home/search?CheckInDate=2023-02-01T00:00:00Z&CheckOutDate=2023-02-05T00:00:00Z&CityName=New%20York&StarRate=4.5&AdultsCapacity=2&ChildernCapacity=1&PageNumber=1&PageSize=5
 
 ###
+GET {{address}}/api/home/featured-deals
